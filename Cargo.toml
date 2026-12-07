@@ -27,7 +27,7 @@ rust-version = "1.100.0"
 
 [workspace.dependencies]
 # MCP
-rmcp = { version = "=3.11.0", features = ["server", "transport-io", "macros", "schemars"] }
+rmcp = { version = "=3.12.1", features = ["server", "transport-io", "macros", "schemars"] }
 
 # TOON
 toon-format = { version = "=0.7.0", default-features = false }
