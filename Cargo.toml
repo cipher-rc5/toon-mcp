@@ -57,7 +57,7 @@ dotenvy = "=0.15.7"
 jiff = { version = "=1.0.1", default-features = false, features = ["std", "perf-inline"] }
 temp-env = "=0.3.6"
 tempfile = "=3.27.0"
-thiserror = "=2.0.21"
+thiserror = "=2.0.24"
 xxhash-rust = { version = "=0.8.21", features = ["xxh3"] }
 
 # Property-based testing
